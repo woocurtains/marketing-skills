@@ -14,6 +14,7 @@ This rule overrides every later section. Before any SEO or GEO copy, keyword, ti
    - `oasis-pool` → `brands/oasis-pool.config.json`
 3. Use that file for business scope, products or services, location, suppliers, visual rules, and copy style. If a fact is not in the config, do not invent it.
 4. Never mix the two brands in one task, page, keyword set, or draft. Do not reuse the other brand's products, services, locations, suppliers, colours, or tone.
+5. **Language Rule.** All marketing copy, SEO/GEO titles, meta descriptions, FAQs, ad copy, and customer-facing outputs MUST be strictly in English (New Zealand English) with ZERO Chinese characters, unless explicitly instructed otherwise.
 
 # AI SEO Tool
 
