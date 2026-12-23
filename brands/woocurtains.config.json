@@ -11,7 +11,9 @@
   ],
   "suppliers": ["Warwick", "Charles Parsons"],
   "visual_rules": {
-    "aspect_ratio": "20:13 horizontal",
+    "website_product_aspect_ratio": "20:13 horizontal",
+    "social_feed_aspect_ratio": "4:5 vertical (1080x1350) or 1:1 square (1080x1080)",
+    "video_story_aspect_ratio": "9:16 vertical (1080x1920)",
     "colors": ["#242424", "#004536", "#553c7c"]
   },
   "copy_style": "SEO and AI search (GEO) friendly, specific, non-formulaic"

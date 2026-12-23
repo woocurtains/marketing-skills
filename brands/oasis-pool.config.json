@@ -48,5 +48,10 @@
     "Weekly pool cleaning",
     "Occasional new pool construction"
   ],
+  "visual_rules": {
+    "social_feed_aspect_ratio": "4:5 vertical (1080x1350) or 1:1 square (1080x1080)",
+    "video_story_aspect_ratio": "9:16 vertical (1080x1920)",
+    "website_aspect_ratio": "16:9 landscape or 4:3 standard"
+  },
   "copy_style": "SEO and AI search (GEO) friendly, specific, non-formulaic. NZ-wide cover orders should read as practical online shopping. Auckland service work should keep local homeowner trust and a clear technical scope."
 }
