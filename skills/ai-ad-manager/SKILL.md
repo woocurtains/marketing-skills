@@ -4,6 +4,19 @@ description: "When the user wants one place to run their Meta and Google Ads, or
 argument-hint: "[company website, e.g. \"https://www.acme.com\"]"
 ---
 
+# Dual-Brand Mode & Language Rule (mandatory)
+
+This rule overrides every later section. Before any ad management, campaign structure, budget advice, keyword targeting, audience, or ad copy task:
+
+1. Confirm the target brand is `woocurtains` or `oasis-pool`. If the user did not name one, ask. Do not guess, and do not default to the last brand used.
+2. Read the matching config and treat it as the only source of truth:
+   - `woocurtains` → `brands/woocurtains.config.json`
+   - `oasis-pool` → `brands/oasis-pool.config.json`
+3. Use that file for business scope, products or services, location, suppliers, visual rules, audiences, and copy style. If a fact is not in the config, do not invent it.
+4. Never mix the two brands in one task, campaign, ad group, keyword set, audience, budget recommendation, or draft. Do not reuse the other brand's products, services, locations, suppliers, audiences, or tone.
+5. **Language Rule.** All ad copy, headlines, descriptions, campaign names, audience labels, and customer-facing outputs MUST be strictly in English (New Zealand English) with ZERO Chinese characters, unless explicitly instructed otherwise.
+6. **Safety gate.** All generated campaign changes, bid or budget adjustments, and ad launches are DRAFT ONLY and require human approval before going live.
+
 # AI Ad Manager
 
 ## Why it exists
