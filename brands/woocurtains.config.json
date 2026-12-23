@@ -1,0 +1,18 @@
+{
+  "brand_name": "WooCurtains & Roman Blinds",
+  "website": "https://woocurtains.co.nz",
+  "location": "Auckland, New Zealand (Workroom in Pakuranga)",
+  "core_products": [
+    "Custom-made curtains (S-fold, pleated)",
+    "Custom Roman blinds",
+    "Sheer curtains",
+    "Fabric samples",
+    "Windoware M-system tracks and decorator rods"
+  ],
+  "suppliers": ["Warwick", "Charles Parsons"],
+  "visual_rules": {
+    "aspect_ratio": "20:13 horizontal",
+    "colors": ["#242424", "#004536", "#553c7c"]
+  },
+  "copy_style": "SEO and AI search (GEO) friendly, specific, non-formulaic"
+}
