@@ -4,6 +4,17 @@ description: "When the user wants keyword research, backlinks, rank tracking or 
 argument-hint: "[your domain and competitors, e.g. \"acme.com vs rival.com, other.com\" | a keyword to research]"
 ---
 
+# Dual-Brand Mode (mandatory)
+
+This rule overrides every later section. Before any SEO or GEO copy, keyword, title, meta description, FAQ, landing-page, or related research task:
+
+1. Confirm the target brand is `woocurtains` or `oasis-pool`. If the user did not name one, ask. Do not guess, and do not default to the last brand used.
+2. Read the matching config and treat it as the only source of truth:
+   - `woocurtains` → `brands/woocurtains.config.json`
+   - `oasis-pool` → `brands/oasis-pool.config.json`
+3. Use that file for business scope, products or services, location, suppliers, visual rules, and copy style. If a fact is not in the config, do not invent it.
+4. Never mix the two brands in one task, page, keyword set, or draft. Do not reuse the other brand's products, services, locations, suppliers, colours, or tone.
+
 # AI SEO Tool
 
 An SEO app the agent deploys into the user's own Graphed project. One Node process serves the page, the JSON
