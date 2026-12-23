@@ -1,15 +1,52 @@
 {
   "brand_name": "Oasis Services (Oasis_pool)",
   "website": "https://oasiservices.co.nz",
-  "location": "Auckland, New Zealand",
-  "core_services": [
-    "New pool construction",
-    "Pool renovations",
-    "Pool liner replacement",
-    "Plaster and paint resurfacing",
-    "Pool covers",
-    "Equipment repair and replacement",
-    "Weekly pool cleaning"
+  "location": "New Zealand. Custom pool covers and thermal covers ship NZ-wide. Liner replacement, renovations, and other on-site work are Auckland local only.",
+  "promotion_priorities": [
+    {
+      "rank": "primary",
+      "weight": "50-55%",
+      "service_area": "NZ-wide e-commerce and shipping",
+      "focus": "Custom pool covers and thermal covers ordered directly online at https://oasiservices.co.nz",
+      "selling_points": [
+        "Wide range of colours and models",
+        "Competitive pricing",
+        "Professionally hemmed and finished edges with eyelets, not raw cut sheets",
+        "Approx. 2-month custom lead time"
+      ]
+    },
+    {
+      "rank": "secondary",
+      "weight": "25%",
+      "service_area": "Auckland local only",
+      "focus": "Pool liner replacement"
+    },
+    {
+      "rank": "third",
+      "weight": "10-15%",
+      "service_area": "Auckland local only",
+      "focus": "Pool renovations"
+    },
+    {
+      "rank": "minor",
+      "weight": "5-10%",
+      "service_area": "Auckland local only",
+      "focus": [
+        "Plaster and paint resurfacing",
+        "Equipment repair and replacement",
+        "Weekly pool cleaning",
+        "Occasional new pool construction"
+      ]
+    }
   ],
-  "copy_style": "Local Auckland homeowner trust, clear technical scope, SEO and AI search (GEO) friendly, non-formulaic"
+  "core_services": [
+    "Custom pool covers and thermal covers",
+    "Pool liner replacement",
+    "Pool renovations",
+    "Plaster and paint resurfacing",
+    "Equipment repair and replacement",
+    "Weekly pool cleaning",
+    "Occasional new pool construction"
+  ],
+  "copy_style": "SEO and AI search (GEO) friendly, specific, non-formulaic. NZ-wide cover orders should read as practical online shopping. Auckland service work should keep local homeowner trust and a clear technical scope."
 }
